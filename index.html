@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+  <title>Crash Candles — Telegram Mini App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Верхняя панель -->
+    <header class="topbar">
+      <div class="wallet" id="wallet">
+        <div class="nick">@player</div>
+        <div class="balance-wrap">
+          <span id="balanceLabel">100.0 TON</span>
+          <button id="depositBtn" class="icon-btn">+</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Страницы -->
+    <main class="page" id="playPage">… (игра Crash как раньше) …</main>
+
+    <main class="page hidden" id="casesPage">
+      <h2>Кейсы</h2>
+      <div class="cases-grid" id="casesGrid"></div>
+      <div class="promo">
+        <input id="promoInput" placeholder="Промокод" />
+        <button id="promoBtn">Использовать</button>
+      </div>
+    </main>
+
+    <!-- Отдельная страница открытия кейса -->
+    <main class="page hidden" id="caseOpenPage">
+      <button id="backToCases" class="small-btn">← Назад</button>
+      <h2 id="caseTitle">Открытие кейса</h2>
+      <div class="case-roulette">
+        <div class="roulette-strip" id="rouletteStrip"></div>
+        <div class="roulette-marker"></div>
+      </div>
+      <button id="rollCaseBtn" class="primary">Открыть</button>
+    </main>
+
+    <main class="page hidden" id="profilePage">
+      <h2>Профиль</h2>
+      <div>Ник: <strong>@player</strong></div>
+      <div>Баланс: <strong id="profileBalance">100.0 TON</strong></div>
+      <h3>Инвентарь</h3>
+      <div id="inventory" class="inventory-grid"></div>
+    </main>
+
+    <!-- Нижняя навигация -->
+    <nav class="bottom-nav">
+      <button class="nav-btn" id="navCases">Кейсы</button>
+      <button class="nav-btn active" id="navPlay">Играть</button>
+      <button class="nav-btn" id="navProfile">Профиль</button>
+    </nav>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

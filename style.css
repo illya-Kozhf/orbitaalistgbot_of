@@ -1,0 +1,37 @@
+
+.case-roulette {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  height: 120px;
+  margin: 20px auto;
+  overflow: hidden;
+  border: 2px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  background: rgba(0,0,0,0.2);
+}
+.roulette-strip {
+  display: flex;
+  transition: transform 5s cubic-bezier(.17,.67,.83,.67);
+}
+.roulette-item {
+  flex: 0 0 100px;
+  height: 100px;
+  margin: 10px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  text-align: center;
+}
+.roulette-marker {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  background: red;
+  transform: translateX(-50%);
+}
